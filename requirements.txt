@@ -1,0 +1,16 @@
+# ============================================================
+# Yêu cầu thư viện - Nhận Diện Biển Số Xe Việt Nam
+# ============================================================
+# Cài đặt: pip install -r requirements.txt
+
+# -- Thư viện cốt lõi --
+opencv-python>=4.5.0   # Computer Vision: đọc ảnh, contour, HOG, SVM
+numpy>=1.21.0          # Xử lý mảng số học
+
+# -- Thư viện chuẩn Python (có sẵn, không cần cài) --
+# math      - tính góc nghiêng biển số
+# os        - xử lý đường dẫn file
+# sys       - cấu hình encoding terminal
+# io        - wrapper UTF-8 cho stdout/stderr
+# re        - regex trong Postprocess
+# collections - Counter dùng trong PlateVoter
