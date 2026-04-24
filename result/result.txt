@@ -1,0 +1,5 @@
+=== Kết quả nhận diện biển số: 19.jpg ===
+
+Biển số 1: 51H04073
+Biển số cuối cùng của video 'video3.mp4' là: 59T2-49609
+Biển số cuối cùng của video 'video1.mp4' là: 59V1-84625

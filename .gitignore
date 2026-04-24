@@ -16,17 +16,6 @@ env/
 svm_model.xml
 
 # Dataset & generated data
-data/
 classifications.txt
 flattened_images.txt
-training_chars.png
 
-# Kết quả nhận dạng
-result/
-results/
-
-# Image & video files
-*.jpg
-*.jpeg
-*.png
-*.mp4
